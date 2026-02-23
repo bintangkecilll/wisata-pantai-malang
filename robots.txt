@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wisatapantaimalang.com/sitemap.xml
+
+# Disallow admin/system files
+User-agent: *
+Disallow: /cgi-bin/

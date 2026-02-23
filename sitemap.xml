@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+    <!-- Homepage -->
+    <url>
+        <loc>https://wisatapantaimalang.com/</loc>
+        <lastmod>2026-02-23</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+    </url>
+
+    <!-- Blog Listing -->
+    <url>
+        <loc>https://wisatapantaimalang.com/blog.html</loc>
+        <lastmod>2026-02-23</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Blog Detail: Pantai Balekambang -->
+    <url>
+        <loc>https://wisatapantaimalang.com/pantai-balekambang-gathering-kantor.html</loc>
+        <lastmod>2026-02-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Blog Detail: Pantai Goa Cina -->
+    <url>
+        <loc>https://wisatapantaimalang.com/pantai-goa-cina-wisata-team-building.html</loc>
+        <lastmod>2026-02-18</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Blog Detail: Pantai Sendang Biru -->
+    <url>
+        <loc>https://wisatapantaimalang.com/paket-wisata-pantai-sendang-biru-malang.html</loc>
+        <lastmod>2026-02-15</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Blog Detail: Pantai Tiga Warna -->
+    <url>
+        <loc>https://wisatapantaimalang.com/aktivitas-gathering-pantai-tiga-warna.html</loc>
+        <lastmod>2026-02-12</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Blog Detail: Tips Memilih Paket Wisata -->
+    <url>
+        <loc>https://wisatapantaimalang.com/tips-memilih-paket-wisata-pantai-malang.html</loc>
+        <lastmod>2026-02-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+</urlset>
